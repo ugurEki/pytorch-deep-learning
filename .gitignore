@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and trained models (usually too large for Git)
+data/
+*.pt
+*.pth
+
+# Environment / secrets
+.env
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
