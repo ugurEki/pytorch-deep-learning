@@ -11,7 +11,7 @@ Each code cell in the notebooks has a short note above it that explains, in simp
 
 | Notebook | Topics |
 |---|---|
-| [0_pytorch_fundamentals.ipynb](pytorch_fundamentals/notebooks/0_pytorch_fundamentals.ipynb) | Checking the PyTorch version and GPU (CUDA) · Tensors: scalar, vector, matrix, 3D tensor · `ndim`, `shape`, `item()`, indexing · Random tensors (`torch.rand`, `size=`, `numel()`, image-shaped tensors) · Zeros and ones (`torch.zeros`, `torch.ones`, element-wise multiplication, `dtype`) |
+| [0_pytorch_fundamentals.ipynb](pytorch_fundamentals/notebooks/0_pytorch_fundamentals.ipynb) | Checking the PyTorch version and GPU (CUDA) · Tensors: scalar, vector, matrix, 3D tensor · `ndim`, `shape`, `item()`, indexing · Random tensors (`torch.rand`, `size=`, `numel()`, image-shaped tensors) · Zeros and ones (`torch.zeros`, `torch.ones`, element-wise multiplication, `dtype`) · Ranges and tensors-like (`torch.arange` with `start`/`end`/`step`, `torch.zeros_like`) |
 
 More notebooks will be added as I go.
 
